@@ -833,3 +833,6 @@ html[data-lang="zh"] .features-stats .meta-item:last-child strong { text-transfo
   .features-stats .meta-item:first-child { padding-left: 0; }
   .features-stats .meta-item:last-child { padding-right: 0; }
 }
+/* Key laboratory credit under the closing eyebrow. */
+.closing > .closing-affiliation { margin: -6px auto 18px; color: var(--muted); font-size: 15px; font-weight: 500; letter-spacing: .01em; }
+@media (max-width: 760px) { .closing > .closing-affiliation { font-size: 14px; } }

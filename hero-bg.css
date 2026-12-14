@@ -59,3 +59,18 @@
   .hero-bg-actions { margin-top: 26px; }
 }
 @media print { .hero-bg-media, .hero-bg-scrim { display: none; } .hero.hero-bg { min-height: 0; background: none; color: #000; } .hero.hero-bg h1, .hero.hero-bg .hero-description strong { color: #000; text-shadow: none; } }
+/* Affiliation: the key laboratory, set as a quiet credit line under the subtitle. */
+.hero.hero-bg .hero-affiliation {
+  display: inline-block;
+  max-width: 760px;
+  margin: 26px auto 0;
+  padding-top: 14px;
+  border-top: 1px solid rgb(255 255 255 / 28%);
+  color: rgb(255 255 255 / 72%);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: .02em;
+  line-height: 1.5;
+}
+@media (max-width: 760px) { .hero.hero-bg .hero-affiliation { margin-top: 20px; font-size: 13px; } }
+@media print { .hero.hero-bg .hero-affiliation { color: #000; border-color: #999; } }
