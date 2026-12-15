@@ -371,7 +371,7 @@ window.REPORT_I18N_ZH = {
 
   /* Closing, footer, dialogs */
   "Xiaomi Auto World Model Team": "小米汽车世界模型团队",
-  "Beijing Key Laboratory of Intelligent Driving Foundation Models and Simulation": "北京市智能驾驶基础模型与仿真重点实验室",
+  "Beijing Key Laboratory of Intelligent Driving Foundation Models and Simulation": "智能驾驶大模型与仿真北京市重点实验室",
   "Explore the full research.": "查看完整研究。",
   "Read technical report": "阅读技术报告",
   "Download PDF": "下载 PDF",
